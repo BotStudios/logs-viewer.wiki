@@ -15,4 +15,11 @@ Install [node.js](https://nodejs.org) if you haven't already. You'll need this i
 | oAuth2 | Enabled/Disable oAuth2 | false |
 | webhookURI | A Discord Webhook URI for logsviewer logging | false |
 
+## 3. Startup the logs viewer
+After going through those necessary steps, its time to try if the logs viewer works. You can straight away open the `start.bat` file if you're on a Windows device. You should be able to startup the bot without opening `start.bat`, or if you're on a linux or macOS device:
+
+  *The following assumes basic knowledge about using command line tools.*
+  - Run `npm ci` in the logs viewer folder before first start up and after every update
+  - Run `npm start` in the logs viewer to start the bot
+
 
