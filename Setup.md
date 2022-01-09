@@ -4,6 +4,7 @@ Install [node.js](https://nodejs.org) if you haven't already. You'll need this i
 ## 2. Edit the config file
   1. Open the config.js in the logs viewer folder. If you don't have a code editor software such as Visual Studio Code, you can simply open the file with a text editor.
   2. Configuration Variables
+
 | Key     | Description        | Required |
 | ------- | ------------------ | -------- |
 | databaseURI | Your MongoDB Database URI (e.g. mongodb+srv://Username:<password>@modmail.mongodb.net/) | true |
